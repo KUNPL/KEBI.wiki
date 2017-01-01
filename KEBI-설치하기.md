@@ -8,7 +8,7 @@
 > git clone https://YOUR_GITHUB_ID@github.com/KUNPL/KEBI.git KEBI
 ```
 
-##환경변수 $KEBIPATH 세팅하기
+##환경변수 $KEBIPATH 설정하기
 bash_profile을 열어서 KEBIPATH를 소스의 위치로 초기화 한다.
 ```bash
 > vi ~/.bash_profile
@@ -17,7 +17,7 @@ bash_profile을 열어서 KEBIPATH를 소스의 위치로 초기화 한다.
 export KEBIPATH='/path/to/KEBI'
 ```
 
-##.rootrc 세팅
+##.rootrc 설정
 .rootrc 를 열어서 아래와 같은 줄을 추가한다.
 ```bash
 > vi ~/.rootrc
