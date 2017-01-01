@@ -3,7 +3,7 @@ KBPad는 TPC용 데이터 컨테이너다. TClonesArray Branch 이름은 "Pad"�
 |이름|타입|설명|함수|기본 값|
 |----|----|----|----|----|
 |fID|Int_t|검출기 상의 패드 고유 ID|GetPadID()|-1|
-|fPlaneID|Int_t|검출기 면이 여러개 있을 떄 사용|GetPlaneID()|0|
+|fPlaneID|Int_t|Plane ID, 검출기 면이 여러개 있을 시 사용|GetPlaneID()|0|
 |fAsAdID|Int_t|AsAd ID|GetAsAdID()|-1|
 |fAGETID|Int_t|AGET ID|GetAGETID()|-1|
 |fChannelID|Int_t|채널 ID|GetChannelID()|-1|
@@ -14,7 +14,7 @@ KBPad는 TPC용 데이터 컨테이너다. TClonesArray Branch 이름은 "Pad"�
 |fLayer|Int_t|패드 플레인상의 section|GetLayer()|-999|
 |fBufferRaw[512]|Short_t|Raw 데이터|Short_t *GetBufferRaw()|{0}|
 |fBufferOut[512]|Double_t|Raw 데이터를 noise correction 한 데이터|Double_t *GetBufferRaw()|{0}|
-|fBaseLine|Double_t|Noise correction 때 빼준 baseLine 위치|GetBaseLine()|0|
+|fBaseLine|Double_t|Noise correction 때 빼준 baseLine 값|GetBaseLine()|0|
 |fNoiseAmp|Double_t|Noise correction 때 구한 noise의 reference channel에 대한 amplitude ratio|GetNoiseAmplitude()|0|
 
 ###패드 사용 예제 매크로
