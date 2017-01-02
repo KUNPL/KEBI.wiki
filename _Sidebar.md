@@ -11,9 +11,9 @@
   - [KBPad](KBPad)
   - KBHit
 - 검출기 추상 클래스
-  - [KBDetector](KBDetector)
+  - KBDetector
     - KBTpc
-  - [KBDetectorPlane](KBDetectorPlane)
+  - KBDetectorPlane
     - KBPadPlane
 - [LAMPS-TPC Prototype](LAMPS-TPC-Prototype)
   - [LAPDecoderTask](LAPDecoderTask)
