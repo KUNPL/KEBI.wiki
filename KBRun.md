@@ -1,4 +1,4 @@
-**KBRun**은 프로그램을 총괄하는 클래스이며 ROOT의 **TTask** 클래스를 상속받아 그 기능을 그대로 이용한다. 다음과 같이 생성한다.
+**KBRun**은 프로그램을 총괄하는 클래스이며 ROOT의 **TTask** 클래스를 상속받아 그 기능을 그대로 이용한다. **TTask** 기능 이외에 단순히 파일을 읽어서 이벤트를 그리거나 분석하는 용도로도 사용할 수 있다.
 
 #1. 생성
 ```c++
@@ -7,7 +7,7 @@ auto run = new KBRun();
 
 #2. 입력 값
 ###RunID
-런 번호, 프로그램에 영향을 미치지 않으며 특정 테스크에서 사용하지 않는 한 필요없다. Input 파일의 RunHeader에 RunID가 있다면 자동으로 세팅된다.
+런 번호, 프로그램에 영향을 미치지 않으며 특정 테스크에서 사용하지 않는 한 필요하지 않다. Input 파일의 RunHeader에 RunID가 있다면 자동으로 세팅된다.
 `SetRunID([번호])`로 입력하고, `GetRunID()`로 값을 받는다.
 ``` c++
 run -> SetRunID(0);
@@ -32,7 +32,7 @@ run -> SetOutputFile("example.out");
 ```
 
 ###Detector
-**KBRun**은 반드시 **KBDetector**를 상속하는 검출기 클래스를 입력으로 넣어주어야 한다. `AddDetector([검출기 포인터])`로 지정한다.
+검출기 클래스는 **KBRun**의 필수 요소이다. **KBRun**는 **KBDetector**를 상속하는 검출기 클래스를 입력으로 넣어주어야 하며 `AddDetector([검출기 포인터])`를 이용한다.
 ```c++
 run -> AddDetector(new KBDetector());
 ```
@@ -58,7 +58,8 @@ run -> Init();
 
 런이 끝나면 자동으로 ROOT가 종료되며 런 정보를 프린트 한다.
 
-#5. 예제
+
+#4-1. 런 예제
 ```c++
 void example_run()
 {
@@ -79,3 +80,27 @@ void example_run()
 }
 ```
 (위 코드는 흐름을 설명하는 예제일 뿐이며 돌아가지 않는다.)
+
+#5. Input 파일 읽기
+초기화 이후에 런을 실행하지 않고 Input 파일을 읽을 수 있다. Branch는 `GetBranch([Branch 이름])`로 가져오며 TObject 형태로 리턴 한다. 이벤트의 개수는 `GetEntries()`, 이벤트를 가져오는 법은 `GetEntry([이벤트 번호])`이다. 기본 TTree 와 동작방법이 같다.
+
+#5-1. Input 파일 읽기 예제 매크로
+```c++
+void read()
+{
+  auto run = new KBRun();
+
+  run -> SetInputFile("example_input.root")
+  run -> AddDetector(new ExampleDetector());
+  run -> Init();
+
+  auto example_array = (TClonesArray *) run -> GetBranch("branch_name");
+   
+  cout << "number of entries: " << run -> GetEntries() << endl;
+  run -> GetEntry(0);
+
+  cout << "number of example elements: " << example_array -> GetEntries() << endl;
+  auto element = (ElementClass *) example_branch -> At(19);
+  ...
+}
+```
