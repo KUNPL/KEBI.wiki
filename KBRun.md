@@ -59,7 +59,7 @@ run -> Init();
 런이 끝나면 자동으로 ROOT가 종료되며 런 정보를 프린트 한다.
 
 
-#4-1. 런 예제
+##4-1. 런 예제
 ```c++
 void example_run()
 {
@@ -84,7 +84,7 @@ void example_run()
 #5. Input 파일 읽기
 초기화 이후에 런을 실행하지 않고 Input 파일을 읽을 수 있다. Branch는 `GetBranch([Branch 이름])`로 가져오며 TObject 형태로 리턴 한다. 이벤트의 개수는 `GetEntries()`, 이벤트를 가져오는 법은 `GetEntry([이벤트 번호])`이다. 기본 TTree 와 동작방법이 같다.
 
-#5-1. Input 파일 읽기 예제 매크로
+##5-1. Input 파일 읽기 예제 매크로
 ```c++
 void read()
 {
