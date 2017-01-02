@@ -10,8 +10,8 @@
 - 데이터 컨테이너
   - [KBPad](KBPad)
   - KBHit
-- 검출기
-  - TPC
+- 검출기 클래스
+  - KBTpc
 - [LAMPS-TPC Prototype](LAMPS-TPC-Prototype)
   - [LAPDecoderTask](LAP-Decoder-Task)
   - [LAPNoiseSubtractionTask](LAP-NoiseSubtraction-Task)
