@@ -11,4 +11,8 @@
   - [KBPad](KBPad)
   - KBHit
 - 검출기
-  - LAMPS TPC Prototype
+  - TPC
+- LAMPS
+  - [LAMPS-TPC Prototype](LAMPS-TPC-Prototype)
+    - [LAPDecoderTask](LAP-Decoder-Task)
+    - [LAPNoiseSubtractionTask](LAP-NoiseSubtraction-Task)
