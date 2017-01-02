@@ -12,7 +12,6 @@
   - KBHit
 - 검출기
   - TPC
-- LAMPS
-  - [LAMPS-TPC Prototype](LAMPS-TPC-Prototype)
-    - [LAPDecoderTask](LAP-Decoder-Task)
-    - [LAPNoiseSubtractionTask](LAP-NoiseSubtraction-Task)
+- [LAMPS-TPC Prototype](LAMPS-TPC-Prototype)
+  - [LAPDecoderTask](LAP-Decoder-Task)
+  - [LAPNoiseSubtractionTask](LAP-NoiseSubtraction-Task)
