@@ -13,5 +13,5 @@
 - 검출기 클래스
   - KBTpc
 - [LAMPS-TPC Prototype](LAMPS-TPC-Prototype)
-  - [LAPDecoderTask](LAP-Decoder-Task)
-  - [LAPNoiseSubtractionTask](LAP-NoiseSubtraction-Task)
+  - [LAPDecoderTask](LAPDecoderTask)
+  - [LAPNoiseSubtractionTask](LAPNoiseSubtractionTask)
