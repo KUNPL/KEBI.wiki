@@ -96,7 +96,7 @@ void read()
 
   auto example_array = (TClonesArray *) run -> GetBranch("branch_name");
    
-  cout << "number of entries: " << run -> GetEntries() << endl;
+  cout << "number of events: " << run -> GetEntries() << endl;
   run -> GetEntry(0);
 
   cout << "number of example elements: " << example_array -> GetEntries() << endl;
