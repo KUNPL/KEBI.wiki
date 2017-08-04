@@ -1,14 +1,14 @@
-##준비
+## 준비
 1. [ROOT](https://root.cern.ch) 버젼 6+
 1. [Git](https://git-scm.com)
 1. Geant4 (옵션)
 
-##KEBI 소스를 가져오기
+## KEBI 소스를 가져오기
 ```bash
 > git clone https://YOUR_GITHUB_ID@github.com/KUNPL/KEBI.git KEBI
 ```
 
-##환경변수 $KEBIPATH 설정하기
+## 환경변수 $KEBIPATH 설정하기
 bash_profile을 열어서 KEBIPATH를 소스의 위치로 초기화 한다.
 ```bash
 > vi ~/.bash_profile
@@ -17,7 +17,7 @@ bash_profile을 열어서 KEBIPATH를 소스의 위치로 초기화 한다.
 export KEBIPATH='/path/to/KEBI'
 ```
 
-##.rootrc 설정
+## .rootrc 설정
 .rootrc 를 열어서 아래와 같은 줄을 추가한다.
 ```bash
 > vi ~/.rootrc
@@ -31,14 +31,14 @@ Rint.Logon: $(KEBIPATH)/macros/rootlogon.C
 #Rint.Logon: $(S2ROOTPATH)/macros/rootlogon.C
 ```
 
-##GETDecoder
+## GETDecoder
 KEBI는 git 서브모듈로  **GETDecoder**를 사용한다. 다음과 같이 가져와서 업데이트 한다.
 ```bash
 > cd $S2ROOTPATH
 > git submodule update --init --recursive
 ```
 
-##컴파일
+## 컴파일
 build 폴더를 만들고 들어간다.
 ```bash
 > mkdir build
@@ -53,7 +53,7 @@ cmake, make:
 [100%] Built target S2ROOT
 ```
 
-##확인하기
+## 확인하기
 KEBI가 정상적으로 컴파일 되었다면 루트를 실행하였을 때 `"Hello KEBI!"`라는 메시지가 나온다.
 ```bash
 > root
@@ -61,7 +61,7 @@ Hello KEBI!
 root [0]
 ```
 
-##컴파일 정보
+## 컴파일 정보
 루트 명령창에서 KBRun::PrintKEBI()라고 치면 다음과 같이 컴파일 정보를 볼 수 있다.
 ```bash
 root [0] KBRun::PrintKEBI()
