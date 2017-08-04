@@ -1,5 +1,3 @@
-[[Home]]
-
 시작하기
 - [KEBI 설치하기](KEBI-install)
 - [런](KBRun)
