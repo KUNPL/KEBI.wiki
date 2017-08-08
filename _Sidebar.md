@@ -2,7 +2,7 @@ __시작하기__
 - [KEBI 설치하기](KEBI-install)
 - [런](KBRun)
 - [이벤트 디스플레이](Event-Display)
-- [클래스 레퍼런스(링크)](https://nuclear.korea.ac.kr/~lamps/annotated.html)
+- [클래스 레퍼런스 (링크)](https://nuclear.korea.ac.kr/~lamps/annotated.html)
 
 __기능__
 - [파라미터 컨테이너](Parameter-Container)
