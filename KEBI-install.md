@@ -54,10 +54,10 @@ cmake, make:
 ```
 
 ## 확인하기
-KEBI가 정상적으로 컴파일 되었다면 루트를 실행하였을 때 `"Hello KEBI!"`라는 메시지가 나온다.
+KEBI가 정상적으로 컴파일 되었다면 루트를 실행하였을 때 `"KEBI Library Loaded"`라는 메시지가 나온다.
 ```bash
 > root
-Hello KEBI!
+KEBI Library Loaded
 root [0]
 ```
 
@@ -68,11 +68,11 @@ root [0] KBRun::PrintKEBI()
 =========================================================
 [KEBI] Compiled Information
 ---------------------------------------------------------
-  KEBI Version       : master.20
+  KEBI Version       : master.80.ccbd435
   GETDecoder Version : .
   KEBI Host Name     : nuclear.korea.ac.kr
-  KEBI User Name     : ejungwoo
-  KEBI Path          : /home/ejungwoo/KEBI
+  KEBI User Name     : lamps
+  KEBI Path          : /home/lamps/KEBI
 =========================================================
 root [1] 
 ```
