@@ -28,13 +28,13 @@ Rint.Logon: $(KEBIPATH)/macros/rootlogon.C
 이 과정은 root를 실행 할 때, root logon 메크로를 불러와서 KEBI 라이브러리를 추가한다.
 위 root를 실행할 때 마다 항상 KEBI 라이브러리를 불러온다. 만약에 이 과정을 제거 하려면 .rootrc에서 이 줄을 주석 처리 하거나 제거하면 된다.
 ```bash
-#Rint.Logon: $(S2ROOTPATH)/macros/rootlogon.C
+#Rint.Logon: $(KEBIPATH)/macros/rootlogon.C
 ```
 
 ## GETDecoder
 KEBI는 git 서브모듈로  **GETDecoder**를 사용한다. 다음과 같이 가져와서 업데이트 한다.
 ```bash
-> cd $S2ROOTPATH
+> cd $KEBI
 > git submodule update --init --recursive
 ```
 
@@ -50,7 +50,7 @@ cmake, make:
 ....
 > make
 ...
-[100%] Built target S2ROOT
+[100%] Built target KEBI
 ```
 
 ## 확인하기
