@@ -18,5 +18,6 @@ __검출기 추상 클래스__
   - KBPadPlane
 
 __[LAMPS-TPC Prototype](LAMPS-TPC-Prototype)__
+  - [Pad Mapping](Pad-Mapping)
   - [LAPDecoderTask](LAPDecoderTask)
   - [LAPNoiseSubtractionTask](LAPNoiseSubtractionTask)
