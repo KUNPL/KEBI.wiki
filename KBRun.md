@@ -27,8 +27,12 @@ Input과 Output 파일은 root 파일로, KBRun에서 런을 돌릴 때 넣어�
 - **Data Tree**: KBRun에 넣어준 Task에서 생성된 데이터를 저장하고 있는 **TTree**. 하나의 Entry가 하나의 이벤트로 이루어져 있으며  Branch는 **TClonesArray** 형태로 저장된다.
 `AddInputFile([파일이름])`, `AddOutputFile([파일이름])`으로 파일을 지정한다. 파일의 경로가 절대 경로가 아닌 경우 `KEBI/data/`에서 파일을 찾거나 생성한다. 파일이름의 `.root`를 생략할 수 있다. Input과 Output파일은 필요하지 않은경우 설정하지 않아도 된다.
 ```c++
-run -> SetInputFile("example.in");
+run -> AddInputFile("example.in");
 run -> SetOutputFile("example.out");
+```
+Output 파일은 RunID가 설정되어 있을 경우 OutputFile은 자동으로 생성된다. 이때 태그를 설정하여 같은 런 이지만 다른 용도의 파일을 구분 할 수 있다.
+```c++
+run -> SetTag("test_run");
 ```
 
 ### Detector
