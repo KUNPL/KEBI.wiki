@@ -1,8 +1,8 @@
-##파일
+## 파일
 - [LAPNoiseSubtractionTask.cc](https://github.com/KUNPL/KEBI/blob/master/LAMPS/task/LAPNoiseSubtractionTask.cc)
 - [LAPNoiseSubtractionTask.hh](https://github.com/KUNPL/KEBI/blob/master/LAMPS/task/LAPNoiseSubtractionTask.hh)
 
-##설명
+## 설명
 "Pad" branch 가 input 파일, 혹은 이 전 task에서 저장되어있어야 하며 KBPad의 fBufferRaw의 노이즈를 제거하여 fBufferOut으로 저장한다. 이 task는 새로운 branch를 만들지 않는다.
 
 한 이벤트에서 같은 패턴의 노이즈를 다음과 같은 과정으로 제거한다.
@@ -15,7 +15,7 @@
 
 신호가 없는 time-bucket 범위는 프로그램 자체적으로 판단이 되지 않으므로 `SetNoiseRange([tb_i], [tb_f])`로 알려준다.
 
-##LAPNoiseSubtractionTask를 사용하여 런을 돌리는 예제 매크로
+## LAPNoiseSubtractionTask를 사용하여 런을 돌리는 예제 매크로
 ```c++
 void decode(Int_t runID = 10)
 {
