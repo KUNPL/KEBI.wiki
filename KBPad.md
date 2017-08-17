@@ -17,7 +17,7 @@ KBPad는 TPC용 데이터 컨테이너 이다. 데이터 Tree의 Branch 이름�
 |fBaseLine|Double_t|Noise correction 때 빼준 baseLine 값|GetBaseLine()|0|
 |fNoiseAmp|Double_t|Noise correction 때 구한 noise의 reference channel에 대한 amplitude ratio|GetNoiseAmplitude()|0|
 
-###패드 사용 예제 매크로
+### 패드 사용 예제 매크로
 ```c++
 {
   auto run = new KBRun();
