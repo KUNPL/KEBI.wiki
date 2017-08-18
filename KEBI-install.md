@@ -10,7 +10,7 @@
 
 ## 환경변수 $KEBIPATH 설정하기
 ```bash
-echo export KEBIPATH='/path/to/KEBI' >> ~/.bash_profile
+echo 'export KEBIPATH='/path/to/KEBI'' >> ~/.bash_profile
 ```
 혹은 bash_profile을 열어서 KEBIPATH를 소스의 위치로 초기화 한다.
 ```bash
@@ -22,7 +22,7 @@ export KEBIPATH='/path/to/KEBI'
 
 ## .rootrc 설정
 ```bash
-> echo Rint.Logon: $(KEBIPATH)/macros/rootlogon.C >> ~/.rootrc
+> echo 'Rint.Logon: $(KEBIPATH)/macros/rootlogon.C' >> ~/.rootrc
 ```
 혹은 .rootrc 를 열어서 아래와 같은 줄을 추가한다.
 ```bash
