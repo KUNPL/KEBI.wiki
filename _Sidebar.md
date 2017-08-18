@@ -3,6 +3,7 @@ __시작하기__
 - [런](KBRun)
 - [이벤트 디스플레이](Event-Display)
 - [클래스 레퍼런스 (링크)](https://nuclear.korea.ac.kr/~lamps/annotated.html)
+- [GETDecoder(임시)](Submodule-GETDecoder)
 
 __기능__
 - [파라미터 컨테이너](Parameter-Container)
