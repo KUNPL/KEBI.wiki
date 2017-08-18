@@ -1,6 +1,6 @@
 ## 준비
 1. [ROOT](https://root.cern.ch) 버젼 6+
-1. [Git](https://git-scm.com)
+1. [Git](https://git-scm.com/book/ko/v1/시작하기)
 1. Geant4 (옵션)
 
 ## KEBI 소스를 가져오기
