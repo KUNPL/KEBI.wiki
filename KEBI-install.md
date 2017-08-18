@@ -10,7 +10,7 @@
 
 ## 환경변수 $KEBIPATH 설정하기
 ```bash
-> echo 'export KEBIPATH='/path/to/KEBI'' >> ~/.bash_profile
+> echo 'export KEBIPATH='[/path/to/KEBI]'' >> ~/.bash_profile
 ```
 혹은 bash_profile을 열어서 KEBIPATH를 소스의 위치로 초기화 한다.
 ```bash
