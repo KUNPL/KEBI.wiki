@@ -5,7 +5,7 @@
 
 ## KEBI 소스를 가져오기
 ```bash
-> git clone https://github.com/KUNPL/KEBI.git
+> git clone https://[github-id]@github.com/KUNPL/KEBI.git
 ```
 
 ## 환경변수 $KEBIPATH 설정하기
