@@ -13,7 +13,9 @@ __데이터 포멧__
 - [기본 (링크)](https://github.com/KUNPL/KEBI/tree/master/source/format)
 - [트랙 (링크)](https://github.com/KUNPL/KEBI/tree/master/source/tracklet)
 
-__[LAMPS-TPC Prototype](LAMPS-TPC-Prototype)__
-  - [Pad Mapping](Pad-Mapping)
+__LAMPS Prototype TPC__
+  - [기본 정보](LAPTpc-기본정보)
+  - [패드 매핑](LAPTpc-Pad-Mapping)
+  - [LAPTpc](LAPTpc)
   - [LAPDecoderTask](LAPDecoderTask)
   - [LAPNoiseSubtractionTask](LAPNoiseSubtractionTask)
