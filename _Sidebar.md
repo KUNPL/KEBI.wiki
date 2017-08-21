@@ -15,7 +15,7 @@ __데이터 포멧__
 
 __LAMPS Prototype TPC__
   - [기본 정보](LAMPS-Prototype-TPC-기본-정보)
-  - [패드 매핑](LAMPS-Prototype-TPC-패드-매핑)
+  - [패드 매핑 (ELPH)](LAMPS-Prototype-TPC-패드-매핑)
   - [LAPTpc](LAPTpc)
   - [LAPDecoderTask](LAPDecoderTask)
   - [LAPNoiseSubtractionTask](LAPNoiseSubtractionTask)
