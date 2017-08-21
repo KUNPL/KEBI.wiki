@@ -1,6 +1,6 @@
 __시작하기__
-- [KEBI 설치하기](KEBI-install)
-- [새로운 프로젝트 만들기](Make-New-Project)
+- [KEBI 설치하기](KEBI-설치하기)
+- [새로운 프로젝트 만들기](새로운-프로젝트-만들기)
 - [런](KBRun)
 - [이벤트 디스플레이](Event-Display)
 - [클래스 레퍼런스 (링크)](https://nuclear.korea.ac.kr/~lamps/annotated.html)
