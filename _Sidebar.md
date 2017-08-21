@@ -3,6 +3,7 @@ __시작하기__
 - [새로운 프로젝트 만들기](새로운-프로젝트-만들기)
 - [런](런)
 - [파라미터](KBParameterContainer)
+- [검출기 클래스](검출기-클래스)
 - [테스크](KBTask)
 - [이벤트 디스플레이](이벤트-디스플레이)
 - [클래스 레퍼런스 (링크)](https://nuclear.korea.ac.kr/~lamps/annotated.html)
@@ -12,11 +13,6 @@ __데이터 컨테이너__
 - [KBPad](KBPad)
 - KBHit
 
-__검출기 추상 클래스__
-- KBDetector
-  - KBTpc
-- KBDetectorPlane
-  - KBPadPlane
 
 __[LAMPS-TPC Prototype](LAMPS-TPC-Prototype)__
   - [Pad Mapping](Pad-Mapping)
