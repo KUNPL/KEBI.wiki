@@ -48,7 +48,7 @@
 
 프로젝트를 시작할 때 Geant4를 사용하려면 `geant4/` 폴더안의 __MZDetectorConstruction__ 클래스를 채워야 한다. 이때 [KEBIDetectorConstruction.cc](https://github.com/KUNPL/KEBI/blob/master/source/geant4/KBDetectorConstruction.cc)의 22번째 줄 과 같이 __runManager__를 가져와서 사용자가 디텍터로 사용하고자 하는 physical volume을 `KBG4RunManager::SesitiveDetector(pvp)`로 (83번째 줄과 같이) 설정해 주어야 한다. 이렇게 설정이 된 볼륨안에서 생성된 스텝은 그 볼륨의 __copyNo.__로 분류되어 데이터가 저장된다. 따라서 최상위 월드를 포함한 모든 physical volume은 반드시 서로 다른 __copyNo.__를 사용해야 한다.
 
-__MZDetectorConstruction__ 이 외의 클래스는 __KEBI__의 기본 클래스를 사용하면 되며 __Geant4__ 메인 프로그램은 `macros/muzi.mc.cc`에 예시로 만들어져 있다. 특별한 경우가 아니면 이 파일을 고칠 일이 없다. 시뮬레이션에 필요한 파라미터는 `vis.mac`과 `run_geant4.mac` 매크로안에서 고칠 수 있다. 빌드를 하면 `muzi.mc.g4sim` 이라는 실행파일이 나오는데 매크로 없이 돌리면 `vis.mac`을 사용하여 event display를 띄워주고 그냥 돌리려면 `run_geant4.mac` 와 같은 매크로를 사용하면 된다. 매크로에 적어야 할 __필수 설정__은 `/run/SetOutputFile`(결과 파일 이름)과 `/run/SetGeneratorFile`(이벤트 제너레이터 파일)이다. 이벤트 제너레이터 파일의 포멧은 다음 [KBMCEventGenerator 헤더](https://github.com/KUNPL/KEBI/blob/master/source/geant4/KBMCEventGenerator.hh)에 설명되어 있으며 예시로 주어진 `$KEBIPATH/input/IQMD_short.gen` 를 참고하면 된다.
+__MZDetectorConstruction__ 이 외의 클래스는 __KEBI__의 기본 클래스를 사용하면 되며 __Geant4__ 메인 프로그램은 `macros/muzi.mc.cc`에 예시로 만들어져 있다. 특별한 경우가 아니면 이 파일을 고칠 일이 없다. 시뮬레이션에 필요한 파라미터는 `vis.mac`과 `run_geant4.mac` 매크로안에서 고칠 수 있다. 빌드를 하면 `muzi.mc.g4sim` 이라는 실행파일이 나오는데 매크로 없이 돌리면 `vis.mac`을 사용하여 event display를 띄워주고 그냥 돌리려면 `run_geant4.mac` 와 같은 매크로를 사용하면 된다. 매크로에 적어야 할 필수설정은 `/run/SetOutputFile`(결과 파일 이름)과 `/run/SetGeneratorFile`(이벤트 제너레이터 파일)이다. 이벤트 제너레이터 파일의 포멧은 다음 [KBMCEventGenerator 헤더](https://github.com/KUNPL/KEBI/blob/master/source/geant4/KBMCEventGenerator.hh)에 설명되어 있으며 예시로 주어진 `$KEBIPATH/input/IQMD_short.gen` 를 참고하면 된다.
 
 ## 빌드
 `$KEBIPAH/CMakeList.txt` 를 열어서   
