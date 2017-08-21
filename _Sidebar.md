@@ -7,8 +7,8 @@ __시작하기__
 - [GETDecoder (임시)](GETDecoder)
 
 __기능__
-- [파라미터 컨테이너](KBParameterContainer)
-- KBTask
+- [KBParameterContainer](KBParameterContainer)
+- [KBTask](KBTask)
 
 __데이터 컨테이너__
 - [KBPad](KBPad)
