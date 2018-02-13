@@ -27,9 +27,9 @@
 auto run = KBRun::GetRun();
 run -> SetInputFile("file.root");
 run -> Init();
-TClonesArray *applArray = KBRun::GetRun() -> GetBranchA("apple");
+TClonesArray *applArray = run -> GetBranchA("apple");
 ```
-이는 다음 코드와 일치한다.
+위는 다음 코드와 일치한다.
 ```c++
 auto file = new TFile("file.root");
 auto tree = (TTree *) file -> Get("data");
@@ -37,5 +37,18 @@ TClonesarray *appleArray = nullptr;
 tree -> SetBranchAddress("apple", &appleArray);
 ```
 
-# 테스크
-`KEBI` 의 테스크는 이벤트 단위로 특정 컨테이너의 배열을 분석하여 다른 컨테이너의 배열을 만드는 일을 한다.
+### 컨테이너 저장하기
+```c++
+auto run = KBRun::GetRun();
+run -> SetOutputFile("file.root");
+run -> Init();
+TClonesArray *applArray = new TClonesArray("TApple");
+run -> RegisterBranch("apple", appleArray);
+```
+위는 다음 코드와 일치한다.
+```c++
+auto file = new TFile("file.root","recreate");
+auto tree = new TTree("data");
+TClonesArray *applArray = new TClonesArray("TApple");
+tree -> Branch("apple", &appleArray);
+```
