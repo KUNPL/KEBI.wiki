@@ -10,14 +10,32 @@
   - 이벤트2
   - ...
 
-### 런
-하나의 런은 트리(`TTree`)로 이루어 진다.
+# 런
+런은 이벤트의 묶음이다. `KEBI`에서 하나의 런은 트리(`TTree`)로 이루어 진다.
 
-### 이벤트
-트리는 하나의 엔트리에 하나의 이벤트를 저장한다. 따라서 트리의 branch는 여러 컨테이너를 저장할 수 있는 `TClonesArray`를 사용한다. 즉, `TClonesArray` 하나가 하나의 이벤트를 의미한다.
+# 이벤트
+이벤트는 트리는 하나의 엔트리에 하나의 이벤트를 저장한다. 따라서 트리의 branch는 여러 컨테이너를 저장할 수 있는 `TClonesArray`를 사용한다. 즉, `TClonesArray` 하나가 하나의 이벤트를 의미한다.
 
-### 컨테이너
-`TClonesArray`는 branch 별로 한 이벤트에서 나오는 트랙, 힛, 스텝 등의 정보를 배열로 담는다.
+# 컨테이너
+`TClonesArray`는 branch 별로 한 이벤트에서 나오는 트랙, 힛, 스텝 등의 정보를 배열로 담는다. `KEBI`는 이러한 트랙, 힛, 스텝 등의 `정보`를 담기 위해서 컨테이너라는 틀을 만든다.
 
-### 테스크
-`KEBI` 의 테스크는 이벤트 단위로 분석을 한다.
+컨테이너(container) 혹은 포멧(format)은 TClonesArray에 담겨야 하기 때문에 TObject를 상속한다.
+
+### 컨테이너 읽기
+가령 TApple 컨테이너(클래스)가 input tree의 branch로 있고 그 이름이 "apple" 이라고 할 때, KBRun에서 이 브랜치를 가져오는 방법은 다음과 같다.
+```c++
+auto run = KBRun::GetRun();
+run -> SetInputFile("file.root");
+run -> Init();
+TClonesArray *applArray = KBRun::GetRun() -> GetBranchA("apple");
+```
+이는 다음 코드와 일치한다.
+```c++
+auto file = new TFile("file.root");
+auto tree = (TTree *) file -> Get("data");
+TClonesarray *appleArray = nullptr;
+tree -> SetBranchAddress("apple", &appleArray);
+```
+
+# 테스크
+`KEBI` 의 테스크는 이벤트 단위로 특정 컨테이너의 배열을 분석하여 다른 컨테이너의 배열을 만드는 일을 한다.
