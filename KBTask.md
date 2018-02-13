@@ -57,4 +57,4 @@ void EXDoSomethingTask::Exec(Option_t*)
 }
 ```
 
-`Exec()`의 처음에는 무조건 output branch를 `Clear("C")` 해준다. 이후에 `TClonesArray::ConstructedAt([색인])`으로 컨테이너를 만들고 input 데이터를 이용하여(위 코드에서는 생략) 컨테이너를 채우면된다.
+`Exec()`의 처음에는 무조건 output branch를 `Clear("C")` 해준다. 이후에 `TClonesArray::ConstructedAt([색인])`으로 컨테이너를 만들고 input 데이터를 이용하여(위 코드에서는 생략) 컨테이너를 채우면된다. `Exec()`는 이벤트 단위 이기 때문에 이 전에 ```input_tree -> GetEntry(event)```, 이 후에 ```output_tree -> Fill()``` 을 한다고 생각하면 된다.
