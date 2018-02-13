@@ -10,7 +10,7 @@ __시작하기__
 - [데이터 구조](데이터-구조)
 - [테스크](테스크)
 - [이벤트 디스플레이](이벤트-디스플레이)
-- [클래스 레퍼런스 (링크)](https://nuclear.korea.ac.kr/~lamps/annotated.html)
+- [클래스 레퍼런스 (링크)](https://nuclear.korea.ac.kr/~lamps)
 
 __데이터 포멧__
 - [기본 (링크)](https://github.com/KUNPL/KEBI/tree/master/source/format)
