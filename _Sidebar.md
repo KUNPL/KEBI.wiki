@@ -15,14 +15,3 @@ __시작하기__
 __데이터 포멧__
 - [기본 (링크)](https://github.com/KUNPL/KEBI/tree/master/source/format)
 - [트랙 (링크)](https://github.com/KUNPL/KEBI/tree/master/source/tracklet)
-
-__LAMPS Prototype TPC__
-  - [기본 정보](LAMPS-Prototype-TPC-기본-정보)
-  - [패드 매핑 (ELPH)](LAMPS-Prototype-TPC-패드-매핑)
-  - [LAPTpc](LAPTpc)
-  - [LAPDecoderTask](LAPDecoderTask)
-  - [LAPNoiseSubtractionTask](LAPNoiseSubtractionTask)
-
-__LAMPS TPC__
-
-__LAMPS Neutron Detector Array__
