@@ -4,4 +4,3 @@
 - [ROOT 가이드](https://opentutorials.org/module/2860)
 - [Geant4 가이드](https://opentutorials.org/module/2275)
 - [지옥에서 온 Git](https://opentutorials.org/module/2676)
-- [github](https://opentutorials.org/module/155)
