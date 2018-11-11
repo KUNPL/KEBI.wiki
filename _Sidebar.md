@@ -1,6 +1,6 @@
 [대문](HOME)
 
-__시작하기__
+__KEBI__
 - [KEBI 설치하기](KEBI-설치하기)
 - [새로운 프로젝트 만들기](새로운-프로젝트-만들기)
 - [검출기 만들기](검출기-만들기)
@@ -15,3 +15,6 @@ __시작하기__
 __데이터 포멧__
 - [기본 (링크)](https://github.com/KUNPL/KEBI/tree/master/source/format)
 - [트랙 (링크)](https://github.com/KUNPL/KEBI/tree/master/source/tracklet)
+
+__LAMPS__
+- [Github Link](https://github.com/KUNPL/LAMPS-High)
