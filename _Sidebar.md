@@ -17,4 +17,4 @@ __데이터 포멧__
 - [트랙 (링크)](https://github.com/KUNPL/KEBI/tree/master/source/tracklet)
 
 __LAMPS__
-- [Github Link](https://github.com/KUNPL/LAMPS-High)
+- [Github Link](https://github.com/KUNPL/LAMPS-HighEnergy)
